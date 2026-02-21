@@ -1,0 +1,14 @@
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\SRMS 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\SRMS 2.AssemblyInfoInputs.cache
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\SRMS 2.AssemblyInfo.cs
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\SRMS 2.csproj.CoreCompileInputs.cache
+C:\Users\HOME\Desktop\SRMS\SRMS 2\bin\Debug\net9.0\SRMS 2.exe
+C:\Users\HOME\Desktop\SRMS\SRMS 2\bin\Debug\net9.0\SRMS 2.deps.json
+C:\Users\HOME\Desktop\SRMS\SRMS 2\bin\Debug\net9.0\SRMS 2.runtimeconfig.json
+C:\Users\HOME\Desktop\SRMS\SRMS 2\bin\Debug\net9.0\SRMS 2.dll
+C:\Users\HOME\Desktop\SRMS\SRMS 2\bin\Debug\net9.0\SRMS 2.pdb
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\SRMS 2.dll
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\refint\SRMS 2.dll
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\SRMS 2.pdb
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\SRMS 2.genruntimeconfig.cache
+C:\Users\HOME\Desktop\SRMS\SRMS 2\obj\Debug\net9.0\ref\SRMS 2.dll
